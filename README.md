@@ -3,7 +3,7 @@
 Um sistema de controle financeiro pessoal feito em React. Comecei a partir de um
 projeto simples de entradas/saídas e fui evoluindo até chegar num painel completo,
 com login por nome, gráficos e visual próprio (nada de dashboard genérico com
-degradê azul 😄).
+degradê azul).
 
 ## O que dá pra fazer
 
