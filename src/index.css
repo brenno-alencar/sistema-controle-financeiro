@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1f6f54;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .paper-texture {
+    background-color: #fbf7ee;
+    background-image: radial-gradient(#e4dcc8 0.6px, transparent 0.6px);
+    background-size: 14px 14px;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+}
